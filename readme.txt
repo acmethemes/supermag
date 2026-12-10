@@ -3,9 +3,9 @@
 Contributors: acmethemes
 Tags: blog, news, e-commerce, one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-menu, custom-logo, editor-style, footer-widgets, featured-images, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.0.0
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,7 +69,10 @@ GNU General Public License for more details.
 - supermag-add-2-240-172.png self-created GPLv2
 - supermag-banner-add.png self-created GPLv2
 
-== Change log ==
+== Changelog ==
+
+= 4.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 4.0.0 - Jul 14 2026 =
 * Updated: WordPress 7.0 compatibility
