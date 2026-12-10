@@ -49,14 +49,6 @@ GNU General Public License for more details.
 
 == Screenshots ==
 
-- https://pixabay.com/en/cheerleaders-girls-hot-sexy-sporty-560455/ - License CC0 Public Domain
-- https://pixabay.com/en/cycling-competition-race-athletes-820177/ - License CC0 Public Domain
-- https://pixabay.com/en/girl-woman-lady-makeup-sunglasses-863120/ - License CC0 Public Domain
-- https://pixabay.com/en/volleyball-women-return-spike-673552/ - License CC0 Public Domain
-- https://pixabay.com/en/soccer-goalkeeper-competition-game-673599/ - License CC0 Public Domain
-- https://pixabay.com/en/woman-female-bike-beauty-model-695451/ - License CC0 Public Domain
-- https://pixabay.com/en/soccer-competition-game-men-males-673606/ - License CC0 Public Domain
-- https://pixabay.com/en/control-work-official-form-427510/ - License CC0 Public Domain
 
 
 == New screenshot: All License CC0 Public Domain : ==
